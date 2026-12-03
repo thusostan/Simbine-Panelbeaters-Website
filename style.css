@@ -1,0 +1,144 @@
+
+body{
+    background-color: rgb(6, 6, 6);
+    background-image: url("WhatsApp Image 2026-11-11 at 23.00.17.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+button{
+    background-color: rgb(98, 99, 23);
+    color: rgb(216, 236, 119);
+    padding: 10px 20px;
+    border: none;s
+    border-radius: 5px;
+    cursor: pointer;
+    animation: fadeIn 1s ease-in;
+}
+h3{
+    color: rgb(247, 240, 240);
+    font-family: "Shojumaru"; system-ui; !important;
+    font-size: 30px !important
+    text-transform: uppercase;
+    letter-spacing: 2px
+};
+
+menu{
+    width: 1000px;
+    height: 700px;
+    float: center;
+}
+ul{
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin-right: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration: none;
+    color:crimson;
+    font-family: Arial;
+    font-weight: bold;
+    transition:0.4s ease-in-out;
+}
+ul li a:hover{
+    color:rgb(255, 0, 0);
+}
+ul{
+    color:chartreuse;
+}
+
+.redaction-35-regular {
+  font-family: "Redaction 35", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-35-bold {
+  font-family: "Redaction 35", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.redaction-35-regular-italic {
+  font-family: "Redaction 35", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+fieldset{
+    background-color: rgba(176, 231, 210, 0);
+    border: 2px solid;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    animation: fadeIn 1s ease-in;
+}
+@keyframes fadIn{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+}
+ to{
+    opacity: 1;
+    transform: translateY(0);
+ }
+}
+
+fieldset:hover{
+    color:rgb(224, 216, 65);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 20px rgba(0,150,255,0.2)0 0 60px rgba(0, 150, 255, 0.6), 0 0 100px rgba(0, 150, 255, 0.4);
+    border-color:
+}
+
+fieldset{
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+fieldset{
+    animation: glow 2.5s infinite;
+}
+@keyframes glow{
+    0% { box-shadow: 0 0 5px }
+    50% { box-shadow: 0 0 20px }
+    100% { box-shadow: 0 0 5px }
+}
+h1 {
+    font-family: "Shojumaru"; system-ui; !important;
+    font-size: 30px !important
+    text-transform: uppercase;
+    letter-spacing: 2px
+    
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+@media (max-width: 600px) {
+    .container, .hero, .services-box {
+        flex-direction: column !important;text-align: center;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    p, li{
+        font-size: 16px;
+    }
+    button, a {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
